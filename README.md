@@ -13,7 +13,7 @@ My name is <strong>Emanuel Dias</strong> and I'm a <strong>Software Engineer</st
 ###
 
 <p align="left">
-🎓 Bachelor's student in <strong>Information Systems</strong> (6/8) at the Federal University of Ceará (UFC) <br>
+🎓 Bachelor's student in <strong>Information Systems</strong> (7/8) at the Federal University of Ceará (UFC) <br>
 🖥️ Strong experience in <strong>Backend Development, distributed systems, and microservices</strong> <br>
 🤖 Practical experience in <strong>Machine Learning</strong><br>
 🎉 Co-founder and Developer of <a href="https://partyhost.com.br">PartyHost</a> <br>
