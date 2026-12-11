@@ -61,6 +61,8 @@ My name is <strong>Emanuel Dias</strong> and I'm a <strong>Software Engineer</st
   &nbsp;&nbsp;
   <img width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" />
   &nbsp;&nbsp;
+  <img width="50" src="https://raw.githubusercontent.com/mlflow/mlflow/refs/heads/master/assets/icon.svg" />
+  &nbsp;&nbsp;
 </div>
 
 <h2 align="left">Databases & Infrastructure</h2>
